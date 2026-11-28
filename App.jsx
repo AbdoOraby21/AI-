@@ -1,4 +1,5 @@
 import { useState, useRef, useEffect } from "react";
+import DevCredit from "./src/DevCredit.jsx";
 
 const SYSTEM_PROMPT = `You are رودمابك للـ AI. You speak Egyptian Arabic mixed with English tech terms. Ask 2-3 questions max then output JSON roadmap.
 
@@ -450,6 +451,7 @@ export default function App() {
               </a>
             </div>
             <div style={{fontSize:10,color:D.text4,letterSpacing:"0.3px"}}>رودمابك للـ AI — طريقك في عالم الذكاء الاصطناعي</div>
+            <DevCredit muted={D.text3} />
           </div>
         </div>
       )}
@@ -468,6 +470,7 @@ export default function App() {
             {" "}&nbsp;·&nbsp;{" "}
             <span style={{color:D.text4,fontSize:11}}>رودمابك للـ AI</span>
           </div>
+          <DevCredit muted={D.text3} />
         </div>
       )}
 
@@ -480,6 +483,10 @@ export default function App() {
         ::-webkit-scrollbar-thumb{background:#6366f144;border-radius:2px}
         input::placeholder{color:#4b5563}
         a{font-family:inherit}
+        .dev-credit__name{font-size:38px}
+        .dev-credit__link:hover .dev-credit__url{opacity:.7}
+        .dev-credit__url{transition:opacity .2s}
+        @media (max-width:480px){.dev-credit__name{font-size:32px}}
       `}</style>
     </div>
   );
